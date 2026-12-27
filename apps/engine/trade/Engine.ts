@@ -651,7 +651,7 @@ private checkAndLockFunds(baseAsset:string,quoteAsset: string,price: string, qua
         //user should have enough baseAsset available >= qty
         if((baseBalance.available) >= numericQuantity){
             //if yes
-            baseBalance.available -= (numericQuantity);
+            baseBalance.available += (numericQuantity);
             baseBalance.lockedOut += (numericQuantity);
 
         }else{
